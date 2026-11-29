@@ -1,39 +1,48 @@
 [
   {
-    "title": "Here\u2019s what happened in crypto today",
-    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+    "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
+    "url": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain",
+    "summary": "PeckShieldAlert said the stolen funds remained in an identified wallet while IBS had dropped 100%.",
     "source": "CoinTelegraph",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-11-29T02:44:09.961402+00:00"
+    "fetched_at": "2026-11-29T11:09:30.106412+00:00"
   },
   {
-    "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
-    "url": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted",
-    "summary": "Sun also urged exchanges to issue warnings, restrict deposits and require disclosure of where funds had gone.",
+    "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
+    "url": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex",
+    "summary": "Demand has \u200bincreased with the growth of AI companies, spurring massive investment in data centers.",
     "source": "CoinTelegraph",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-11-29T02:44:09.961463+00:00"
+    "fetched_at": "2026-11-29T11:09:30.106469+00:00"
   },
   {
-    "title": "Options Show Skepticism in World\u2019s Best Stock Market This Month",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-29/options-show-skepticism-in-world-s-best-stock-market-this-month",
-    "summary": "India\u2019s stock market is roaring back. But beneath the surface, traders are showing signs of caution.",
+    "title": "Israeli Prosecutors Seek Pause in Netanyahu Trial, Open to Talks",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-29/israeli-prosecutes-seek-pause-in-netanyahu-trial-open-to-talks",
+    "summary": "State prosecutors are seeking a week-long pause in Prime Minister Benjamin Netanyahu\u2019s criminal trial, the Israeli Justice Ministry says in a statement, following judges\u2019 comments and proposals regarding the charges at a Nov. 25 hearing.",
     "source": "Bloomberg Markets",
     "category": "Markets",
     "tier": 10,
-    "fetched_at": "2026-11-29T02:44:11.268101+00:00"
+    "fetched_at": "2026-11-29T11:09:30.413512+00:00"
   },
   {
-    "title": "Korean Stocks\u2019 116% Run Gives Way to a Bust With Few Parallels",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-29/korean-stocks-116-run-gives-way-to-a-bust-with-few-parallels",
-    "summary": "Even in the ever-volatile world of stock markets, few benchmark indexes have soared and crashed within a single year to the extent the Kospi has in 2026.",
+    "title": "OPEC+ to Keep Oil Quotas Flat in Early 2027, Delegates Say",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-29/opec-to-keep-output-quotas-flat-in-first-quarter-delegates-say",
+    "summary": "OPEC+ has an agreement in principle to keep oil production quotas unchanged during the first quarter, according to two delegates who asked not to be identified.",
     "source": "Bloomberg Markets",
     "category": "Markets",
     "tier": 10,
-    "fetched_at": "2026-11-29T02:44:11.268150+00:00"
+    "fetched_at": "2026-11-29T11:09:30.413556+00:00"
+  },
+  {
+    "title": "Inside Bhutan\u2019s Bitcoin Strategy w/ 3iQ\u2019s Tommaso Mancuso",
+    "url": "https://bitcoinmagazine.com/videos/inside-bhutans-bitcoin-strategy-w-3iqs-tommaso-mancuso",
+    "summary": "&#9654;Bitcoin Magazine\n\nInside Bhutan\u2019s Bitcoin Strategy w/ 3iQ\u2019s Tommaso Mancuso\nTommaso Mancuso \u2014 President &#38; CIO of 3iQ \u2014 joins Spencer Nichols on the Bitcoin Magazine Podcast to explain how Bhutan built one of the world's most unusual Bitcoin stories.\nThis post Inside Bhutan\u2019s Bitcoin Strat",
+    "source": "Bitcoin Magazine",
+    "category": "Crypto",
+    "tier": 9,
+    "fetched_at": "2026-11-29T11:09:30.230811+00:00"
   },
   {
     "title": "Binance Fully Lifts Withdrawal Suspension a Month After $6.3 Billion Hack",
@@ -42,16 +51,7 @@
     "source": "Bitcoin Magazine",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-11-29T02:44:10.249956+00:00"
-  },
-  {
-    "title": "Russia\u2019s VTB Opens Bitcoin Trading as Central Bank Finalizes Crypto Test",
-    "url": "https://bitcoinmagazine.com/news/russia-vtb-bitcoin-trading-crypto-test",
-    "summary": "Bitcoin Magazine\n\nRussia&#8217;s VTB Opens Bitcoin Trading as Central Bank Finalizes Crypto Test\nVTB began letting qualified investors trade bitcoin in its app on Friday, a day after the Bank of Russia approved the knowledge test every crypto buyer must pass. SPB Exchange plans to open spot trading ",
-    "source": "Bitcoin Magazine",
-    "category": "Crypto",
-    "tier": 9,
-    "fetched_at": "2026-11-29T02:44:10.250007+00:00"
+    "fetched_at": "2026-11-29T11:09:30.230881+00:00"
   },
   {
     "title": "AI Usage Is Soaring But Spending Has Stalled. Here's What It Means",
@@ -60,7 +60,7 @@
     "source": "Decrypt",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-11-29T02:44:10.397611+00:00"
+    "fetched_at": "2026-11-29T11:09:30.276827+00:00"
   },
   {
     "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
@@ -69,7 +69,7 @@
     "source": "Decrypt",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-11-29T02:44:10.397657+00:00"
+    "fetched_at": "2026-11-29T11:09:30.276869+00:00"
   },
   {
     "title": "Russian venture capitalist revealed as multibillion-dollar stakeholder in Tether: FT",
@@ -78,7 +78,7 @@
     "source": "The Block",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-11-29T02:44:10.536460+00:00"
+    "fetched_at": "2026-11-29T11:09:30.316436+00:00"
   },
   {
     "title": "WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO",
@@ -87,7 +87,7 @@
     "source": "The Block",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-11-29T02:44:10.536510+00:00"
+    "fetched_at": "2026-11-29T11:09:30.316482+00:00"
   },
   {
     "title": "The Russian billionaire with a secret stake in Tether",
@@ -96,15 +96,15 @@
     "source": "Financial Times",
     "category": "Markets",
     "tier": 9,
-    "fetched_at": "2026-11-29T02:44:12.007651+00:00"
+    "fetched_at": "2026-11-29T11:09:30.869654+00:00"
   },
   {
-    "title": "AI agents are coming for big business",
-    "url": "https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2?syn-25a6b1a6=1",
-    "summary": "The technology could unleash much greater competition. But users are wary of giving away too much",
+    "title": "Back when Big Tech was good",
+    "url": "https://www.ft.com/content/3abe586a-1fc0-4f8d-8509-a29928c5b8da",
+    "summary": "Adriano Olivetti saw a \u2018technological republic\u2019 as a means of social emancipation \u2014 not a tool to mine and monetise data",
     "source": "Financial Times",
     "category": "Markets",
     "tier": 9,
-    "fetched_at": "2026-11-29T02:44:12.007696+00:00"
+    "fetched_at": "2026-11-29T11:09:30.869691+00:00"
   }
 ]
