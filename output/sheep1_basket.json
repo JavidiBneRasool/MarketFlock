@@ -1,57 +1,57 @@
 [
   {
-    "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
-    "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+    "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+    "url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
     "summary": "",
     "source": "CoinDesk",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-12-05T08:35:06.774508+00:00"
+    "fetched_at": "2026-12-05T17:35:03.924293+00:00"
   },
   {
-    "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
-    "url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
+    "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
+    "url": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
     "summary": "",
     "source": "CoinDesk",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-12-05T08:35:06.774553+00:00"
+    "fetched_at": "2026-12-05T17:35:03.924360+00:00"
   },
   {
-    "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
-    "url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report",
-    "summary": "The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin call days later.",
+    "title": "Here\u2019s what happened in crypto today",
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
     "source": "CoinTelegraph",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-12-05T08:35:06.892306+00:00"
+    "fetched_at": "2026-12-05T17:35:04.052347+00:00"
   },
   {
-    "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
-    "url": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock",
-    "summary": "Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share.",
+    "title": "Binance announces post-quantum upgrade for blockchain security",
+    "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security",
+    "summary": "The plan includes a cold-wallet migration and at least $10 million for blockchain security work.",
     "source": "CoinTelegraph",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-12-05T08:35:06.892348+00:00"
+    "fetched_at": "2026-12-05T17:35:04.052411+00:00"
   },
   {
-    "title": "Oil Firm With Indian Roots Is Quietly Building a Nigerian Empire",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-05/oil-firm-with-indian-roots-is-quietly-building-a-nigerian-empire",
-    "summary": "A Nigerian oil company, founded by two brothers once at the center of one of India\u2019s biggest corporate scandals, is rapidly expanding its reach across Africa\u2019s top crude producer.",
+    "title": "Pointed! Bloomberg\u2019s Weekly News Quiz For Risk-Takers",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-05/pointed-bloomberg-s-weekly-news-quiz-for-risk-takers-video",
+    "summary": "Pointed offers a strategic twist to the news quiz format, testing not just players\u2019 knowledge of the news but also their confidence in their answers. Join Bloomberg\u2019s Lisa Mateo, Christina Ruffini and Tim Stenovec as they play and check out the quiz for yourself at Bloomberg.com (Source: Bloomberg)",
     "source": "Bloomberg Markets",
     "category": "Markets",
     "tier": 10,
-    "fetched_at": "2026-12-05T08:35:07.732991+00:00"
+    "fetched_at": "2026-12-05T17:35:04.977986+00:00"
   },
   {
-    "title": "China Highway Tunnel Fire Kills 26 in Fujian, CCTV Reports",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-05/china-highway-tunnel-fire-kills-22-in-fujian-province-cctv-says",
-    "summary": "At least 26 people were killed after a truck caught fire inside a highway tunnel in southeastern China, trapping vehicles behind it, according to state broadcaster China Central Television.",
+    "title": "By The Way: Headlines You May Have Missed",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-05/by-the-way-headlines-you-may-have-missed-video",
+    "summary": "Ad space on your family home walls, co-owning a home with friends, and location tracking in relationships: Join Lisa Mateo, Christina Ruffini and Tim Stenovec for a roundup of headlines you may have missed, but gotta see. (Source: Bloomberg)",
     "source": "Bloomberg Markets",
     "category": "Markets",
     "tier": 10,
-    "fetched_at": "2026-12-05T08:35:07.733048+00:00"
+    "fetched_at": "2026-12-05T17:35:04.978040+00:00"
   },
   {
     "title": "Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder",
@@ -60,7 +60,7 @@
     "source": "Bitcoin Magazine",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-05T08:35:07.092832+00:00"
+    "fetched_at": "2026-12-05T17:35:04.264762+00:00"
   },
   {
     "title": "Adam Back Says Bitcoin\u2019s Quantum Response Is \u2018Under Control\u2019 After Selloff",
@@ -69,25 +69,34 @@
     "source": "Bitcoin Magazine",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-05T08:35:07.092876+00:00"
+    "fetched_at": "2026-12-05T17:35:04.264829+00:00"
   },
   {
-    "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
-    "url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
-    "summary": "The Bitcoin index specified in Trump Media\u2019s loan agreement fell below an independently estimated liquidation range.",
+    "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+    "url": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+    "summary": "Ripple is speeding up its plan to protect the XRP Ledger from future quantum computers, making it a top priority for 2027.",
     "source": "Decrypt",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-05T08:35:07.166865+00:00"
+    "fetched_at": "2026-12-05T17:35:04.379867+00:00"
   },
   {
-    "title": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
-    "url": "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule",
-    "summary": "The final rule greenlights bets on game outcomes, scores and season stats as \"unlikely\" to violate its public-interest standard, while flagging player-injury, officiating, in-game prop and youth-sports contracts as likely barred.",
+    "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don\u2019t Really Know",
+    "url": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
+    "summary": "As AI makes cyberattacks cheaper and faster, businesses are questioning whether the companies developing these powerful models should also bear some financial responsibility for the damage they help cause.",
     "source": "Decrypt",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-05T08:35:07.166901+00:00"
+    "fetched_at": "2026-12-05T17:35:04.379930+00:00"
+  },
+  {
+    "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
+    "url": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
+    "summary": "The Bank Policy Institute, a nonpartisan research firm that represents leading banks, opposed Payward's application in a June comment letter.",
+    "source": "The Block",
+    "category": "Crypto",
+    "tier": 9,
+    "fetched_at": "2026-12-05T17:35:04.502806+00:00"
   },
   {
     "title": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more",
@@ -96,15 +105,6 @@
     "source": "The Block",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-05T08:35:07.262794+00:00"
-  },
-  {
-    "title": "Bitcoin\u2019s drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters",
-    "url": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
-    "summary": "Trump Media sent $25 million to cover a Blockchain.com margin call on its bitcoin-backed loan, Reuters reported.",
-    "source": "The Block",
-    "category": "Crypto",
-    "tier": 9,
-    "fetched_at": "2026-12-05T08:35:07.262838+00:00"
+    "fetched_at": "2026-12-05T17:35:04.502867+00:00"
   }
 ]
