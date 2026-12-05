@@ -1,21 +1,21 @@
 [
   {
+    "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+    "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+    "summary": "",
+    "source": "CoinDesk",
+    "category": "Crypto",
+    "tier": 10,
+    "fetched_at": "2026-12-05T23:33:01.878198+00:00"
+  },
+  {
     "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
     "url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
     "summary": "",
     "source": "CoinDesk",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-12-05T17:35:03.924293+00:00"
-  },
-  {
-    "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
-    "url": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
-    "summary": "",
-    "source": "CoinDesk",
-    "category": "Crypto",
-    "tier": 10,
-    "fetched_at": "2026-12-05T17:35:03.924360+00:00"
+    "fetched_at": "2026-12-05T23:33:01.878256+00:00"
   },
   {
     "title": "Here\u2019s what happened in crypto today",
@@ -24,7 +24,7 @@
     "source": "CoinTelegraph",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-12-05T17:35:04.052347+00:00"
+    "fetched_at": "2026-12-05T23:33:01.988210+00:00"
   },
   {
     "title": "Binance announces post-quantum upgrade for blockchain security",
@@ -33,25 +33,34 @@
     "source": "CoinTelegraph",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-12-05T17:35:04.052411+00:00"
+    "fetched_at": "2026-12-05T23:33:01.988267+00:00"
   },
   {
-    "title": "Pointed! Bloomberg\u2019s Weekly News Quiz For Risk-Takers",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-05/pointed-bloomberg-s-weekly-news-quiz-for-risk-takers-video",
-    "summary": "Pointed offers a strategic twist to the news quiz format, testing not just players\u2019 knowledge of the news but also their confidence in their answers. Join Bloomberg\u2019s Lisa Mateo, Christina Ruffini and Tim Stenovec as they play and check out the quiz for yourself at Bloomberg.com (Source: Bloomberg)",
+    "title": "Philippine Central Bank Chief Keeps Door Open to Further Hike",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-05/philippines-central-bank-says-may-raise-benchmark-rate-further",
+    "summary": "Philippines Central Bank Governor Eli Remolona signaled that another interest-rate increase remains possible this month, saying policymakers are more concerned about the outlook for inflation than a recent easing in price pressures.",
     "source": "Bloomberg Markets",
     "category": "Markets",
     "tier": 10,
-    "fetched_at": "2026-12-05T17:35:04.977986+00:00"
+    "fetched_at": "2026-12-05T23:33:02.766120+00:00"
   },
   {
-    "title": "By The Way: Headlines You May Have Missed",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-05/by-the-way-headlines-you-may-have-missed-video",
-    "summary": "Ad space on your family home walls, co-owning a home with friends, and location tracking in relationships: Join Lisa Mateo, Christina Ruffini and Tim Stenovec for a roundup of headlines you may have missed, but gotta see. (Source: Bloomberg)",
+    "title": "Meloni Pledges Energy Aid Igniting 2027 Reelection Campaign",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-05/meloni-pledges-energy-aid-igniting-2027-reelection-campaign",
+    "summary": "Giorgia Meloni announced a new \u20ac2.5 billion ($2.7 billion) energy aid package that will be approved in coming weeks, setting the stage for her reelection bid as Italians prepare to go to the polls in 2027.",
     "source": "Bloomberg Markets",
     "category": "Markets",
     "tier": 10,
-    "fetched_at": "2026-12-05T17:35:04.978040+00:00"
+    "fetched_at": "2026-12-05T23:33:02.766165+00:00"
+  },
+  {
+    "title": "Anthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Threat",
+    "url": "https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat",
+    "summary": "Bitcoin Magazine\n\nAnthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Threat\nAnthropic and OpenAI said the cryptography weaknesses their AI models found are not an immediate threat, sending bitcoin briefly back toward $45,000.\nThis post Anthropic, OpenAI Say AI-Found Encryption Flaws P",
+    "source": "Bitcoin Magazine",
+    "category": "Crypto",
+    "tier": 9,
+    "fetched_at": "2026-12-05T23:33:02.175470+00:00"
   },
   {
     "title": "Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder",
@@ -60,16 +69,7 @@
     "source": "Bitcoin Magazine",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-05T17:35:04.264762+00:00"
-  },
-  {
-    "title": "Adam Back Says Bitcoin\u2019s Quantum Response Is \u2018Under Control\u2019 After Selloff",
-    "url": "https://bitcoinmagazine.com/news/adam-back-bitcoin-quantum-under-control",
-    "summary": "Bitcoin Magazine\n\nAdam Back Says Bitcoin&#8217;s Quantum Response Is &#8216;Under Control&#8217; After Selloff\nBlockstream CEO Adam Back told Bitcoin Magazine TV the rumors behind bitcoin's quantum selloff are overblown and that a post-quantum plan is on track for January.\nThis post Adam Back Says B",
-    "source": "Bitcoin Magazine",
-    "category": "Crypto",
-    "tier": 9,
-    "fetched_at": "2026-12-05T17:35:04.264829+00:00"
+    "fetched_at": "2026-12-05T23:33:02.175522+00:00"
   },
   {
     "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
@@ -78,7 +78,7 @@
     "source": "Decrypt",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-05T17:35:04.379867+00:00"
+    "fetched_at": "2026-12-05T23:33:02.247211+00:00"
   },
   {
     "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don\u2019t Really Know",
@@ -87,24 +87,24 @@
     "source": "Decrypt",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-05T17:35:04.379930+00:00"
+    "fetched_at": "2026-12-05T23:33:02.247262+00:00"
   },
   {
-    "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
-    "url": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
-    "summary": "The Bank Policy Institute, a nonpartisan research firm that represents leading banks, opposed Payward's application in a June comment letter.",
+    "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
+    "summary": "The labs said the U.S. government's post-quantum standards aren't affected and the weaknesses pose no immediate threat to the public.",
     "source": "The Block",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-05T17:35:04.502806+00:00"
+    "fetched_at": "2026-12-05T23:33:02.319926+00:00"
   },
   {
-    "title": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more",
-    "url": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718",
-    "summary": "In today's newsletter, Standard Chartered cuts bitcoin price targets through 2030; Metaplanet could sell bitcoin worth over $320 million; and more.",
+    "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+    "summary": "Experts have attributed most of the transfers to a single early miner and not Bitcoin's mysterious creator Satoshi Nakamoto.",
     "source": "The Block",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-05T17:35:04.502867+00:00"
+    "fetched_at": "2026-12-05T23:33:02.319977+00:00"
   }
 ]
