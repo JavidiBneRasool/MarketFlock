@@ -1,21 +1,21 @@
 [
   {
-    "title": "After AI ate the seed funding, crypto venture faces 2027 reckoning",
-    "url": "https://www.coindesk.com/business/2026/12/11/after-ai-ate-the-seed-funding-crypto-venture-faces-2027-reckoning",
+    "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
+    "url": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
     "summary": "",
     "source": "CoinDesk",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-12-12T03:50:10.832075+00:00"
+    "fetched_at": "2026-12-12T19:03:17.025315+00:00"
   },
   {
-    "title": "AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027",
-    "url": "https://www.coindesk.com/business/2026/12/11/ai-agents-went-mainstream-in-2026-but-their-use-of-crypto-was-mostly-limited-to-micropayments-that-might-not-change-in-2027",
+    "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
+    "url": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
     "summary": "",
     "source": "CoinDesk",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-12-12T03:50:10.832139+00:00"
+    "fetched_at": "2026-12-12T19:03:17.025382+00:00"
   },
   {
     "title": "Here\u2019s what happened in crypto today",
@@ -24,34 +24,43 @@
     "source": "CoinTelegraph",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-12-12T03:50:10.893948+00:00"
+    "fetched_at": "2026-12-12T19:03:17.148728+00:00"
   },
   {
-    "title": "US lawmaker moves to block CFTC\u2019s prediction market framework",
-    "url": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule",
-    "summary": "Rep. Dina Titus is seeking to overturn the CFTC\u2019s entire event contracts rule, arguing that it undermines state and tribal authority over sports betting.",
+    "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+    "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai",
+    "summary": "Crypto comes with mathematical proofs and guarantees that fiat currencies can\u2019t provide, he said.",
     "source": "CoinTelegraph",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-12-12T03:50:10.893996+00:00"
+    "fetched_at": "2026-12-12T19:03:17.148796+00:00"
   },
   {
-    "title": "IMF Approves $1.2 Billion in Loans to Bolster Pakistan Finances",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-12/imf-approves-1-2-billion-in-loans-to-bolster-pakistan-finances",
-    "summary": "The International Monetary Fund approved the release of $1.2 billion in loans to Pakistan, bolstering the South Asian nation\u2019s finances as it grapples with the economic fallout from the Middle East conflict.",
+    "title": "Plunging US Bank Stocks Flash a Dangerous Sign for Markets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-12/plunging-bank-stocks-are-a-dangerous-sign-for-market-and-economy",
+    "summary": "US banks sit at a unique place in the financial system, reaching consumers, businesses and the Washington policy apparatus. So when the stocks tank, it\u2019s often a worrying sign for markets and the broader economy.",
     "source": "Bloomberg Markets",
     "category": "Markets",
     "tier": 10,
-    "fetched_at": "2026-12-12T03:50:12.106123+00:00"
+    "fetched_at": "2026-12-12T19:03:18.007214+00:00"
   },
   {
-    "title": "Modi Eyes Major Trade Deals in Global Trip as US Talks Drag On",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-12/modi-eyes-major-trade-deals-in-global-trip-as-us-talks-drag-on",
-    "summary": "Indian Prime Minister Narendra Modi is looking to seal two major trade deals in just over a week, seeking to shed his country\u2019s protectionist image and build new partnerships in the face of still uncertain US ties.",
+    "title": "G-20 Summit in Miami, Govt shutdown averted, Lutnick to Testify",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-12/bloomberg-this-weekend-12-12-2026-video",
+    "summary": "The news doesn\u2019t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend\u2019s biggest headlines, LIVE from New York. Joined by Christopher Papakaliatis, Director, Writer, Actor, Adena Friedman, Nasdaq, Chair and CEO, Sadek Wah",
     "source": "Bloomberg Markets",
     "category": "Markets",
     "tier": 10,
-    "fetched_at": "2026-12-12T03:50:12.106166+00:00"
+    "fetched_at": "2026-12-12T19:03:18.007268+00:00"
+  },
+  {
+    "title": "Shinobi: Bitcoin\u2019s Post-Quantum Tripwire Design \u201cCoercive\u201d \u2014 Users MUST be Free to Choose",
+    "url": "https://bitcoinmagazine.com/videos/shinobi-bitcoins-post-quantum-tripwire-design-coercive-users-must-be-free-to-choose",
+    "summary": "&#9654;Bitcoin Magazine\n\nShinobi: Bitcoin\u2019s Post-Quantum Tripwire Design \u201cCoercive\u201d \u2014 Users MUST be Free to Choose\nThe core developers' post-quantum design includes a \"tripwire\" that could switch off elliptic curve spending.\nThis post Shinobi: Bitcoin\u2019s Post-Quantum Tripwire Design \u201cCoercive\u201d \u2014 User",
+    "source": "Bitcoin Magazine",
+    "category": "Crypto",
+    "tier": 9,
+    "fetched_at": "2026-12-12T19:03:17.489534+00:00"
   },
   {
     "title": "Keith McCullough: \u201cThe Mother of All Bubbles\u201d Meets a Fed Policy Mistake",
@@ -60,16 +69,16 @@
     "source": "Bitcoin Magazine",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-12T03:50:11.105796+00:00"
+    "fetched_at": "2026-12-12T19:03:17.489602+00:00"
   },
   {
-    "title": "US Regulators Push 2027 Crypto Rules Even After Senate Stalls CLARITY Act",
-    "url": "https://bitcoinmagazine.com/news/us-regulators-push-2027-crypto",
-    "summary": "Bitcoin Magazine\n\nUS Regulators Push 2027 Crypto Rules Even After Senate Stalls CLARITY Act\nSEC, CFTC and banking agencies are writing crypto rules under existing authority after the Senate blocked the CLARITY Act 49-50, with an SEC official aiming to finish within two years.\nThis post US Regulators",
-    "source": "Bitcoin Magazine",
+    "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
+    "url": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
+    "summary": "AI models are finding bugs in crypto code and cryptography, a boon for auditors that could also help attackers find weaknesses first.",
+    "source": "Decrypt",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-12T03:50:11.105847+00:00"
+    "fetched_at": "2026-12-12T19:03:17.574726+00:00"
   },
   {
     "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
@@ -78,33 +87,24 @@
     "source": "Decrypt",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-12T03:50:11.194975+00:00"
+    "fetched_at": "2026-12-12T19:03:17.574783+00:00"
   },
   {
-    "title": "'I Don't Think He Should Be CEO': Lawmakers Rebuke Jensen Huang After Classified Hearing",
-    "url": "https://decrypt.co/385006/i-dont-think-he-should-be-ceo-lawmakers-rebuke-jensen-huang-after-classified-hearing",
-    "summary": "Lawmakers said they left Huang's closed-door hearing more concerned, as Nvidia pledged to keep ownership of AI systems it supplies overseas.",
-    "source": "Decrypt",
-    "category": "Crypto",
-    "tier": 9,
-    "fetched_at": "2026-12-12T03:50:11.195019+00:00"
-  },
-  {
-    "title": "Fed\u2019s Waller says \u2018DeFi crypto bros\u2019 can\u2019t escape the need for trust",
-    "url": "https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916",
-    "summary": "Fed Gov. Waller said tokenized assets still depend on trust, laws and governance, and called CBDCs \"a solution searching for a problem.\"",
+    "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
+    "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+    "summary": "Bitcoin and Hyperliquid funds were the only two of 15 categories to post weekly inflows, and U.S. spot crypto ETFs took in about $493.3 million combined.",
     "source": "The Block",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-12T03:50:11.272931+00:00"
+    "fetched_at": "2026-12-12T19:03:17.654877+00:00"
   },
   {
-    "title": "Bitcoin would recover \u2018pretty fast\u2019 if hackers stole and dumped Satoshi\u2019s coins, BitGo CEO says",
-    "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761",
-    "summary": "Mike Belshe argued that the long-term security of Bitcoin matters more than fighting over the what to do about Satoshi's holdings.",
+    "title": "\u2018gg no re\u2019: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
+    "url": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
+    "summary": "About 40 minutes after the attack began, the attacker's wallet posted an onchain message bragging about the exploit: \"gg no re see you on x.com.\"",
     "source": "The Block",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-12T03:50:11.272978+00:00"
+    "fetched_at": "2026-12-12T19:03:17.654941+00:00"
   }
 ]
