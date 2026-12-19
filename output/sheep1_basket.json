@@ -6,7 +6,7 @@
     "source": "CoinDesk",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-12-19T00:56:56.324972+00:00"
+    "fetched_at": "2026-12-19T05:51:21.713203+00:00"
   },
   {
     "title": "Bullish, Equiniti plan to make traditional stocks convertible into digital shares around the clock",
@@ -15,7 +15,7 @@
     "source": "CoinDesk",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-12-19T00:56:56.325044+00:00"
+    "fetched_at": "2026-12-19T05:51:21.713273+00:00"
   },
   {
     "title": "Binance restricts KuCoin transactions following EU sanctions",
@@ -24,7 +24,7 @@
     "source": "CoinTelegraph",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-12-19T00:56:56.422126+00:00"
+    "fetched_at": "2026-12-19T05:51:21.798741+00:00"
   },
   {
     "title": "Here\u2019s what happened in crypto today",
@@ -33,25 +33,25 @@
     "source": "CoinTelegraph",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-12-19T00:56:56.422192+00:00"
+    "fetched_at": "2026-12-19T05:51:21.798808+00:00"
   },
   {
-    "title": "Wall Street Regulator Scraps Equities Trade-Through Rule",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-regulator-scraps-equities-trade-through-rule",
-    "summary": "The US Securities and Exchange Commission finalized a measure Friday to scrap a decades-old rule that ensured investors get the best possible price for their trades.",
+    "title": "First Brands\u2019 Trustee Objects to Weil\u2019s $165 Million Fees",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-19/first-brands-trustee-objects-to-weil-s-165-million-case-fees",
+    "summary": "First Brands Group\u2019s Chapter 7 trustee has objected to the $165 million in fees and expenses law firm Weil, Gotshal &amp; Manges is seeking for its work in the bankruptcy of the defunct auto-parts supplier.",
     "source": "Bloomberg Markets",
     "category": "Markets",
     "tier": 10,
-    "fetched_at": "2026-12-19T00:56:57.327247+00:00"
+    "fetched_at": "2026-12-19T05:51:22.728991+00:00"
   },
   {
-    "title": "The Mystery Firm Behind a Record $6.3 Billion Heist at Binance",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-18/the-mystery-firm-behind-a-record-6-3-billion-heist-at-binance",
-    "summary": "In mid-October, just weeks before hackers stole $6.3 billion from the crypto exchange Binance, a little-known startup called CITA Lab published advice on how companies could strengthen their defenses against cyberattacks.",
+    "title": "VietJet to Take Delivery of 14 New Aircraft After Legal Dispute",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-19/vietjet-to-take-delivery-of-14-new-aircraft-after-legal-dispute",
+    "summary": "VietJet Aviation JSC is set to take delivery of 14 new aircraft over the next two weeks as it seeks to put a long-running leasing dispute that has overshadowed its ambitious expansion plans behind it.",
     "source": "Bloomberg Markets",
     "category": "Markets",
     "tier": 10,
-    "fetched_at": "2026-12-19T00:56:57.327306+00:00"
+    "fetched_at": "2026-12-19T05:51:22.729050+00:00"
   },
   {
     "title": "Marty Bent: The Real Endgame Behind the AI and Quantum Panic",
@@ -60,7 +60,7 @@
     "source": "Bitcoin Magazine",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-19T00:56:56.725988+00:00"
+    "fetched_at": "2026-12-19T05:51:21.974806+00:00"
   },
   {
     "title": "Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades",
@@ -69,7 +69,7 @@
     "source": "Bitcoin Magazine",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-19T00:56:56.726091+00:00"
+    "fetched_at": "2026-12-19T05:51:21.974869+00:00"
   },
   {
     "title": "Crypto Thefts Topped a Record $10 Billion in 2026\u2014With North Korea Behind Most of It",
@@ -78,7 +78,7 @@
     "source": "Decrypt",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-19T00:56:56.836492+00:00"
+    "fetched_at": "2026-12-19T05:51:22.070157+00:00"
   },
   {
     "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
@@ -87,7 +87,16 @@
     "source": "Decrypt",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-19T00:56:56.836553+00:00"
+    "fetched_at": "2026-12-19T05:51:22.070217+00:00"
+  },
+  {
+    "title": "Bitcoin\u2019s \u2018Waystone\u2019 quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
+    "url": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
+    "summary": "In today's newsletter, Bitcoin developers revise quantum upgrade proposal after community pushback; dormant bitcoin addresses move $92 million after more than a decade; and more.",
+    "source": "The Block",
+    "category": "Crypto",
+    "tier": 9,
+    "fetched_at": "2026-12-19T05:51:22.160306+00:00"
   },
   {
     "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
@@ -96,15 +105,6 @@
     "source": "The Block",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-19T00:56:56.907312+00:00"
-  },
-  {
-    "title": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
-    "url": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
-    "summary": "Binance is expanding on its Circle partnership with four new USDC-settled traditional asset perpetuals.",
-    "source": "The Block",
-    "category": "Crypto",
-    "tier": 9,
-    "fetched_at": "2026-12-19T00:56:56.907390+00:00"
+    "fetched_at": "2026-12-19T05:51:22.160367+00:00"
   }
 ]
