@@ -6,7 +6,7 @@
     "source": "CoinDesk",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-12-20T07:16:59.655364+00:00"
+    "fetched_at": "2026-12-20T13:53:16.891599+00:00"
   },
   {
     "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
@@ -15,16 +15,7 @@
     "source": "CoinDesk",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-12-20T07:16:59.655454+00:00"
-  },
-  {
-    "title": "Binance restricts KuCoin transactions following EU sanctions",
-    "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions",
-    "summary": "The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions.",
-    "source": "CoinTelegraph",
-    "category": "Crypto",
-    "tier": 10,
-    "fetched_at": "2026-12-20T07:16:59.770529+00:00"
+    "fetched_at": "2026-12-20T13:53:16.891685+00:00"
   },
   {
     "title": "Here\u2019s what happened in crypto today",
@@ -33,25 +24,16 @@
     "source": "CoinTelegraph",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-12-20T07:16:59.770594+00:00"
+    "fetched_at": "2026-12-20T13:53:16.983990+00:00"
   },
   {
-    "title": "Essar Ports Wins Bid for $867-Million India Logistics Hub",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-20/essar-ports-wins-bid-for-867-million-india-logistics-hub",
-    "summary": "Essar Ports Ltd. won the contract to build an integrated infrastructure hub at Dadri in northern India with an investment of about 80 billion rupees ($867 million), expanding operations beyond seaports into inland freight and logistics.",
-    "source": "Bloomberg Markets",
-    "category": "Markets",
+    "title": "Microsoft accelerates post-quantum encryption development: Reuters",
+    "url": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters",
+    "summary": "Microsoft \u200bwill advance its transition \u200bto hybrid cryptography to end-2027 from 2029.",
+    "source": "CoinTelegraph",
+    "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-12-20T07:17:00.478265+00:00"
-  },
-  {
-    "title": "Hong Kong\u2019s IPO Boom Loses Steam With 600 Deals in Waiting",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
-    "summary": "Hong Kong\u2019s biggest fundraising boom in years is losing steam, raising questions over whether the city can sustain its revival as a global listing hub as the artificial intelligence trade falters and regulatory scrutiny intensifies.",
-    "source": "Bloomberg Markets",
-    "category": "Markets",
-    "tier": 10,
-    "fetched_at": "2026-12-20T07:17:00.478329+00:00"
+    "fetched_at": "2026-12-20T13:53:16.984051+00:00"
   },
   {
     "title": "America\u2019s Energy Bottleneck is Forcing a Race for the Arctic",
@@ -60,7 +42,7 @@
     "source": "Bitcoin Magazine",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-20T07:17:00.024202+00:00"
+    "fetched_at": "2026-12-20T13:53:17.208432+00:00"
   },
   {
     "title": "Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum",
@@ -69,7 +51,7 @@
     "source": "Bitcoin Magazine",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-20T07:17:00.024270+00:00"
+    "fetched_at": "2026-12-20T13:53:17.208496+00:00"
   },
   {
     "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
@@ -78,7 +60,7 @@
     "source": "Decrypt",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-20T07:17:00.093314+00:00"
+    "fetched_at": "2026-12-20T13:53:17.310956+00:00"
   },
   {
     "title": "Crypto Thefts Topped a Record $10 Billion in 2026\u2014With North Korea Behind Most of It",
@@ -87,7 +69,7 @@
     "source": "Decrypt",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-20T07:17:00.093380+00:00"
+    "fetched_at": "2026-12-20T13:53:17.311018+00:00"
   },
   {
     "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
@@ -96,7 +78,7 @@
     "source": "The Block",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-20T07:17:00.171701+00:00"
+    "fetched_at": "2026-12-20T13:53:17.394163+00:00"
   },
   {
     "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
@@ -105,6 +87,24 @@
     "source": "The Block",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-20T07:17:00.171768+00:00"
+    "fetched_at": "2026-12-20T13:53:17.394227+00:00"
+  },
+  {
+    "title": "OpenAI faces harsher demands from lenders as doubts about its future grow",
+    "url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1",
+    "summary": "ChatGPT maker is being offered stricter terms because of ballooning losses and spending",
+    "source": "Financial Times",
+    "category": "Markets",
+    "tier": 9,
+    "fetched_at": "2026-12-20T13:55:31.394820+00:00"
+  },
+  {
+    "title": "Europe warned of threat to tax revenues from AI revolution",
+    "url": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1",
+    "summary": "Governments must \u2018urgently\u2019 game-plan how they would replace income from labour if more jobs are automated, experts warn",
+    "source": "Financial Times",
+    "category": "Markets",
+    "tier": 9,
+    "fetched_at": "2026-12-20T13:55:31.394883+00:00"
   }
 ]
