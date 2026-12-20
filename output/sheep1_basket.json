@@ -6,7 +6,7 @@
     "source": "CoinDesk",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-12-20T01:30:43.584083+00:00"
+    "fetched_at": "2026-12-20T07:16:59.655364+00:00"
   },
   {
     "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
@@ -15,7 +15,7 @@
     "source": "CoinDesk",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-12-20T01:30:43.584152+00:00"
+    "fetched_at": "2026-12-20T07:16:59.655454+00:00"
   },
   {
     "title": "Binance restricts KuCoin transactions following EU sanctions",
@@ -24,7 +24,7 @@
     "source": "CoinTelegraph",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-12-20T01:30:43.705894+00:00"
+    "fetched_at": "2026-12-20T07:16:59.770529+00:00"
   },
   {
     "title": "Here\u2019s what happened in crypto today",
@@ -33,25 +33,25 @@
     "source": "CoinTelegraph",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-12-20T01:30:43.705950+00:00"
+    "fetched_at": "2026-12-20T07:16:59.770594+00:00"
   },
   {
-    "title": "Japan Lays Groundwork for Revival of Its Tiny\u00a0Options Market",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-20/japan-lays-groundwork-for-revival-of-its-tiny-options-market",
-    "summary": "Efforts to boost Japan\u2019s tiny listed options market could finally start paying off.",
+    "title": "Essar Ports Wins Bid for $867-Million India Logistics Hub",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-20/essar-ports-wins-bid-for-867-million-india-logistics-hub",
+    "summary": "Essar Ports Ltd. won the contract to build an integrated infrastructure hub at Dadri in northern India with an investment of about 80 billion rupees ($867 million), expanding operations beyond seaports into inland freight and logistics.",
     "source": "Bloomberg Markets",
     "category": "Markets",
     "tier": 10,
-    "fetched_at": "2026-12-20T01:30:44.838903+00:00"
+    "fetched_at": "2026-12-20T07:17:00.478265+00:00"
   },
   {
-    "title": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly",
-    "summary": "Hedge funds are taking a bigger role in purchasing high-grade corporate bonds as Wall Street increasingly leans on fast-money buyers to absorb an unprecedented wave of AI debt.",
+    "title": "Hong Kong\u2019s IPO Boom Loses Steam With 600 Deals in Waiting",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
+    "summary": "Hong Kong\u2019s biggest fundraising boom in years is losing steam, raising questions over whether the city can sustain its revival as a global listing hub as the artificial intelligence trade falters and regulatory scrutiny intensifies.",
     "source": "Bloomberg Markets",
     "category": "Markets",
     "tier": 10,
-    "fetched_at": "2026-12-20T01:30:44.838957+00:00"
+    "fetched_at": "2026-12-20T07:17:00.478329+00:00"
   },
   {
     "title": "America\u2019s Energy Bottleneck is Forcing a Race for the Arctic",
@@ -60,7 +60,7 @@
     "source": "Bitcoin Magazine",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-20T01:30:44.014275+00:00"
+    "fetched_at": "2026-12-20T07:17:00.024202+00:00"
   },
   {
     "title": "Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum",
@@ -69,7 +69,7 @@
     "source": "Bitcoin Magazine",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-20T01:30:44.014336+00:00"
+    "fetched_at": "2026-12-20T07:17:00.024270+00:00"
   },
   {
     "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
@@ -78,7 +78,7 @@
     "source": "Decrypt",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-20T01:30:44.122627+00:00"
+    "fetched_at": "2026-12-20T07:17:00.093314+00:00"
   },
   {
     "title": "Crypto Thefts Topped a Record $10 Billion in 2026\u2014With North Korea Behind Most of It",
@@ -87,7 +87,7 @@
     "source": "Decrypt",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-20T01:30:44.122685+00:00"
+    "fetched_at": "2026-12-20T07:17:00.093380+00:00"
   },
   {
     "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
@@ -96,7 +96,7 @@
     "source": "The Block",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-20T01:30:44.223275+00:00"
+    "fetched_at": "2026-12-20T07:17:00.171701+00:00"
   },
   {
     "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
@@ -105,6 +105,6 @@
     "source": "The Block",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-20T01:30:44.223332+00:00"
+    "fetched_at": "2026-12-20T07:17:00.171768+00:00"
   }
 ]
