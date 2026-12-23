@@ -6,7 +6,7 @@
     "source": "CoinDesk",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-12-23T00:00:18.152430+00:00"
+    "fetched_at": "2026-12-23T05:01:15.262860+00:00"
   },
   {
     "title": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
@@ -15,43 +15,52 @@
     "source": "CoinDesk",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-12-23T00:00:18.152503+00:00"
+    "fetched_at": "2026-12-23T05:01:15.262932+00:00"
   },
   {
-    "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
-    "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident",
-    "summary": "Paribu founder Yasin Oral said customer funds are safe and the majority of its assets are stored in cold wallets. ",
+    "title": "Governments take services offline as AI hackers threaten Christmas",
+    "url": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas",
+    "summary": "Authorities in Australia, Switzerland and Japan are restricting access to online services amid concerns that hackers could exploit reduced staffing over the holidays.",
     "source": "CoinTelegraph",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-12-23T00:00:18.357463+00:00"
+    "fetched_at": "2026-12-23T05:01:15.398176+00:00"
   },
   {
-    "title": "Here\u2019s what happened in crypto today",
-    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+    "title": "US lawmakers urge crypto, banks to go post-quantum in \u2018no-fail mission\u2019",
+    "url": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission",
+    "summary": "The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concerns over advances in AI-powered cryptanalysis.",
     "source": "CoinTelegraph",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-12-23T00:00:18.357528+00:00"
+    "fetched_at": "2026-12-23T05:01:15.398243+00:00"
   },
   {
-    "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks",
-    "summary": "Gold held a decline as concerns deepened over rising oil prices and further interest-rate hikes by the Federal Reserve.",
+    "title": "Stocks Drop on Concern Over Chip Curbs, Oil Falls: Markets Wrap",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates",
+    "summary": "Asia\u2019s benchmark stock index fell with US equity futures as concern over tighter curbs on US chip exports outweighed a report that President Donald Trump expressed skepticism about the bill. Oil declined.",
     "source": "Bloomberg Markets",
     "category": "Markets",
     "tier": 10,
-    "fetched_at": "2026-12-23T00:00:19.287221+00:00"
+    "fetched_at": "2026-12-23T05:01:16.550811+00:00"
   },
   {
-    "title": "Grab to Hike Singapore Customer Fees to Fund Worker Pensions",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-22/grab-to-hike-singapore-customer-fees-to-fund-worker-pensions",
-    "summary": "Grab Holdings Ltd. will raise platform fees for users in Singapore from Jan. 1, citing higher mandatory pension contributions for gig workers.",
+    "title": "India\u2019s Company Bond Rush Sets Stage for Record December Quarter",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-23/india-s-company-bond-rush-sets-stage-for-record-december-quarter",
+    "summary": "India\u2019s local-currency corporate bond market is heading for its record December-quarter sales as companies race to lock in borrowing costs in anticipation of further monetary tightening and higher yields.",
     "source": "Bloomberg Markets",
     "category": "Markets",
     "tier": 10,
-    "fetched_at": "2026-12-23T00:00:19.287276+00:00"
+    "fetched_at": "2026-12-23T05:01:16.550896+00:00"
+  },
+  {
+    "title": "Matt Crosby\u2019s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon",
+    "url": "https://bitcoinmagazine.com/videos/matt-crosbys-bitcoin-2027-macro-outlook-new-all-time-high-on-the-horizon",
+    "summary": "&#9654;Bitcoin Magazine\n\nMatt Crosby\u2019s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon\nLook Into Bitcoin research director Matt Crosby shares his 2027 macro outlook for Bitcoin, saying six figures and a new all-time high could be on the horizon.\nThis post Matt Crosby\u2019s Bitcoin 2027 Macr",
+    "source": "Bitcoin Magazine",
+    "category": "Crypto",
+    "tier": 9,
+    "fetched_at": "2026-12-23T05:01:15.742419+00:00"
   },
   {
     "title": "Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin",
@@ -60,16 +69,7 @@
     "source": "Bitcoin Magazine",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-23T00:00:18.584648+00:00"
-  },
-  {
-    "title": "Bitcoin Price Soars Past $48,000 as Traders Point to Anthropic\u2019s Claude Notes on Quantum Defenses",
-    "url": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000",
-    "summary": "Bitcoin Magazine\n\nBitcoin Price Soars Past $48,000 as Traders Point to Anthropic\u2019s Claude Notes on Quantum Defenses\nThe bitcoin price climbed from $45,502.09 at 3:24 p.m. ET to over $48,000 at 5:00 p.m. ET, as traders tied the rally to Anthropic\u2019s Claude-written cryptography notes.\nThis post Bitcoin",
-    "source": "Bitcoin Magazine",
-    "category": "Crypto",
-    "tier": 9,
-    "fetched_at": "2026-12-23T00:00:18.584730+00:00"
+    "fetched_at": "2026-12-23T05:01:15.742485+00:00"
   },
   {
     "title": "Five of the Best-Performing Crypto Stocks of 2026",
@@ -78,7 +78,7 @@
     "source": "Decrypt",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-23T00:00:18.684790+00:00"
+    "fetched_at": "2026-12-23T05:01:15.869050+00:00"
   },
   {
     "title": "Decrypt\u2019s Emerging Tech Trend of the Year 2026: Agentic AI",
@@ -87,7 +87,7 @@
     "source": "Decrypt",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-23T00:00:18.684852+00:00"
+    "fetched_at": "2026-12-23T05:01:15.869106+00:00"
   },
   {
     "title": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
@@ -96,7 +96,7 @@
     "source": "The Block",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-23T00:00:18.783901+00:00"
+    "fetched_at": "2026-12-23T05:01:15.972084+00:00"
   },
   {
     "title": "CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could \u2018spark a liquidity crisis\u2019",
@@ -105,6 +105,6 @@
     "source": "The Block",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-23T00:00:18.783975+00:00"
+    "fetched_at": "2026-12-23T05:01:15.972147+00:00"
   }
 ]
