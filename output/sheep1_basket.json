@@ -1,57 +1,66 @@
 [
   {
-    "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
-    "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
+    "title": "XRP falls 19% in a month as sellers keep the upper hand on Binance",
+    "url": "https://www.coindesk.com/markets/2026/12/23/xrp-falls-19-in-a-month-as-sellers-keep-the-upper-hand-on-binance",
     "summary": "",
     "source": "CoinDesk",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-12-23T05:01:15.262860+00:00"
+    "fetched_at": "2026-12-23T12:48:35.539712+00:00"
   },
   {
-    "title": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
-    "url": "https://www.coindesk.com/policy/2026/12/22/cftc-sues-california-over-kalshi-legal-action-adding-to-slate-of-states-it-s-fighting",
+    "title": "Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears",
+    "url": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears",
     "summary": "",
     "source": "CoinDesk",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-12-23T05:01:15.262932+00:00"
+    "fetched_at": "2026-12-23T12:48:35.539783+00:00"
   },
   {
-    "title": "Governments take services offline as AI hackers threaten Christmas",
-    "url": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas",
-    "summary": "Authorities in Australia, Switzerland and Japan are restricting access to online services amid concerns that hackers could exploit reduced staffing over the holidays.",
+    "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
+    "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade",
+    "summary": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards.",
     "source": "CoinTelegraph",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-12-23T05:01:15.398176+00:00"
+    "fetched_at": "2026-12-23T12:48:35.675020+00:00"
   },
   {
-    "title": "US lawmakers urge crypto, banks to go post-quantum in \u2018no-fail mission\u2019",
-    "url": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission",
-    "summary": "The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concerns over advances in AI-powered cryptanalysis.",
+    "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
+    "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals",
+    "summary": "Paribu CEO Yasin Oral said hackers stole $13.6 million from the exchange\u2019s hot wallets in 12 minutes before its security system blocked further unauthorized requests.",
     "source": "CoinTelegraph",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-12-23T05:01:15.398243+00:00"
+    "fetched_at": "2026-12-23T12:48:35.675085+00:00"
   },
   {
-    "title": "Stocks Drop on Concern Over Chip Curbs, Oil Falls: Markets Wrap",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates",
-    "summary": "Asia\u2019s benchmark stock index fell with US equity futures as concern over tighter curbs on US chip exports outweighed a report that President Donald Trump expressed skepticism about the bill. Oil declined.",
+    "title": "European Stocks Extend Gains as Oil\u2019s Pullback Boosts Cyclicals",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-23/european-stocks-rise-for-a-fifth-day-with-boost-from-lower-oil",
+    "summary": "European stocks extended their gains into a fifth session, with cyclical sectors among the top performers following a retreat in oil prices.",
     "source": "Bloomberg Markets",
     "category": "Markets",
     "tier": 10,
-    "fetched_at": "2026-12-23T05:01:16.550811+00:00"
+    "fetched_at": "2026-12-23T12:48:36.974206+00:00"
   },
   {
-    "title": "India\u2019s Company Bond Rush Sets Stage for Record December Quarter",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-23/india-s-company-bond-rush-sets-stage-for-record-december-quarter",
-    "summary": "India\u2019s local-currency corporate bond market is heading for its record December-quarter sales as companies race to lock in borrowing costs in anticipation of further monetary tightening and higher yields.",
+    "title": "European Gas Drops as US Rules Out Immediate Strike on Iran",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-23/european-gas-fluctuates-as-us-rules-out-immediate-strike-on-iran",
+    "summary": "European natural gas slipped after US President Donald Trump said there\u2019s no immediate plan to attack Iran, even as strikes on tankers in the Middle East escalated.",
     "source": "Bloomberg Markets",
     "category": "Markets",
     "tier": 10,
-    "fetched_at": "2026-12-23T05:01:16.550896+00:00"
+    "fetched_at": "2026-12-23T12:48:36.974264+00:00"
+  },
+  {
+    "title": "New Illinois Bitcoin Tax: 324 Merchants Now Accepting Bitcoin",
+    "url": "https://bitcoinmagazine.com/culture/illinois-bitcoin-tax-vagabond",
+    "summary": "Bitcoin Magazine\n\nNew Illinois Bitcoin Tax: 324 Merchants Now Accepting Bitcoin\nState aims to collect millions through taxing 0.2% of all Illinois bitcoin transactions in the state, starting in July 2027\nThis post New Illinois Bitcoin Tax: 324 Merchants Now Accepting Bitcoin first appeared on Bitcoi",
+    "source": "Bitcoin Magazine",
+    "category": "Crypto",
+    "tier": 9,
+    "fetched_at": "2026-12-23T12:48:36.091128+00:00"
   },
   {
     "title": "Matt Crosby\u2019s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon",
@@ -60,51 +69,42 @@
     "source": "Bitcoin Magazine",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-23T05:01:15.742419+00:00"
+    "fetched_at": "2026-12-23T12:48:36.091198+00:00"
   },
   {
-    "title": "Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin",
-    "url": "https://bitcoinmagazine.com/news/nomad-exploiter-pleads-guilty-laundering",
-    "summary": "Bitcoin Magazine\n\nNomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin\nGurevich pleaded guilty to three counts of money laundering tied to 103 WBTC and 300 WETH stolen from the Nomad Bridge, and faces sentencing on March 22, 2027.\nThis post Nomad Exploiter Pleads Guil",
-    "source": "Bitcoin Magazine",
-    "category": "Crypto",
-    "tier": 9,
-    "fetched_at": "2026-12-23T05:01:15.742485+00:00"
-  },
-  {
-    "title": "Five of the Best-Performing Crypto Stocks of 2026",
-    "url": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
-    "summary": "Despite a brutal crypto winter, several crypto-related companies delivered impressive gains in 2026, driven by multibillion-dollar AI deals, alternative cryptocurrency investments, and new business models beyond traditional Bitcoin mining.",
+    "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
+    "url": "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room",
+    "summary": "Live prices, launches and where the money's moving across Solana, Robinhood Chain and Arc. The Trenches is open, brought to you by Phantom.",
     "source": "Decrypt",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-23T05:01:15.869050+00:00"
+    "fetched_at": "2026-12-23T12:48:36.192138+00:00"
   },
   {
-    "title": "Decrypt\u2019s Emerging Tech Trend of the Year 2026: Agentic AI",
-    "url": "https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai",
-    "summary": "OpenClaw and Hermes helped turn autonomous AI assistants into a global phenomenon in 2026, pushing tech giants to rethink how people interact with software, the internet, and even digital money.",
+    "title": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial",
+    "url": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
+    "summary": "The stake goes to a trust run by a former Democratic senator, a day after ProPublica traced $366 million to Trump-linked wallets.",
     "source": "Decrypt",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-23T05:01:15.869106+00:00"
+    "fetched_at": "2026-12-23T12:48:36.192200+00:00"
   },
   {
-    "title": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
-    "url": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
-    "summary": "Zcash rallied",
+    "title": "\u2018No-fail mission\u2019: US lawmakers press financial and crypto firms on quantum readiness",
+    "url": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632",
+    "summary": "US House leaders warned of heightened risks facing financial institutions amid accelerating AI development.",
     "source": "The Block",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-23T05:01:15.972084+00:00"
+    "fetched_at": "2026-12-23T12:48:36.294563+00:00"
   },
   {
-    "title": "CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could \u2018spark a liquidity crisis\u2019",
-    "url": "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593",
-    "summary": "The CFTC is attempting to block California's lawsuit against Kalshi, warning of a potential liquidity crisis.",
+    "title": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
+    "url": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
+    "summary": "In today's newsletter, Anthropic's cryptography research sends Zcash soaring; Circle makes $300 million bet on onchain derivatives with Variational; and more.",
     "source": "The Block",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-23T05:01:15.972147+00:00"
+    "fetched_at": "2026-12-23T12:48:36.294631+00:00"
   }
 ]
