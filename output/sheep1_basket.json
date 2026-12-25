@@ -6,7 +6,7 @@
     "source": "CoinDesk",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-12-24T22:31:11.043127+00:00"
+    "fetched_at": "2026-12-25T02:50:07.463114+00:00"
   },
   {
     "title": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
@@ -15,7 +15,16 @@
     "source": "CoinDesk",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-12-24T22:31:11.043177+00:00"
+    "fetched_at": "2026-12-25T02:50:07.463176+00:00"
+  },
+  {
+    "title": "6 of the biggest crypto security questions this year",
+    "url": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year",
+    "summary": "With over $9 billion in crypto stolen this year, we ask security experts the burning questions on holders\u2019 minds heading into 2027.",
+    "source": "CoinTelegraph",
+    "category": "Crypto",
+    "tier": 10,
+    "fetched_at": "2026-12-25T02:50:07.565797+00:00"
   },
   {
     "title": "AI advances put banks\u2019 quantum security plans on a 2027 fast track: Danny Ryan",
@@ -24,34 +33,25 @@
     "source": "CoinTelegraph",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-12-24T22:31:11.103910+00:00"
+    "fetched_at": "2026-12-25T02:50:07.565857+00:00"
   },
   {
-    "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
-    "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million",
-    "summary": "A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto wallets.",
-    "source": "CoinTelegraph",
-    "category": "Crypto",
-    "tier": 10,
-    "fetched_at": "2026-12-24T22:31:11.103957+00:00"
-  },
-  {
-    "title": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended",
-    "summary": "Emerging-market stocks and currencies advanced as the US and China agreed to extend their trade truce by six months, easing concerns over global commerce and lifting investor appetite for riskier assets.",
+    "title": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026",
+    "summary": "Foreign investors this year are on track to buy the most Japanese stocks since 2013, and some strategists are expecting the trend to continue next year as the global AI rally loses momentum.",
     "source": "Bloomberg Markets",
     "category": "Markets",
     "tier": 10,
-    "fetched_at": "2026-12-24T22:31:11.766771+00:00"
+    "fetched_at": "2026-12-25T02:50:08.382890+00:00"
   },
   {
-    "title": "Latest Oil Market News and Analysis for Dec. 24",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24",
-    "summary": "Oil wavered with Iran\u2019s ongoing attacks on merchant shipping doing little to derail the flow of crude through the Strait of Hormuz.",
+    "title": "Mexico\u2019s Utility Grants Approval To 46 Renewable Energy Projects",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-24/mexico-s-utility-grants-approval-to-46-renewable-energy-projects",
+    "summary": "Mexico\u2019s state power utility Comision Federal de Electricidad granted approval to 46 renewable energy projects under its public-private partnership plan, paving the way for more clean energy generation to be added to the country\u2019s strained grid.",
     "source": "Bloomberg Markets",
     "category": "Markets",
     "tier": 10,
-    "fetched_at": "2026-12-24T22:31:11.766819+00:00"
+    "fetched_at": "2026-12-25T02:50:08.382942+00:00"
   },
   {
     "title": "How to Talk Bitcoin to Your Relatives Over the Holidays",
@@ -60,7 +60,7 @@
     "source": "Bitcoin Magazine",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-24T22:31:11.292136+00:00"
+    "fetched_at": "2026-12-25T02:50:07.785031+00:00"
   },
   {
     "title": "Shawn Owen: Next Fed Print \u201cInevitable\u201d \u2014 Bitcoin Investing Outlook 2027",
@@ -69,7 +69,7 @@
     "source": "Bitcoin Magazine",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-24T22:31:11.292185+00:00"
+    "fetched_at": "2026-12-25T02:50:07.785088+00:00"
   },
   {
     "title": "The Best AI Large Language Models of 2026",
@@ -78,7 +78,7 @@
     "source": "Decrypt",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-24T22:31:11.356550+00:00"
+    "fetched_at": "2026-12-25T02:50:07.867202+00:00"
   },
   {
     "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
@@ -87,7 +87,16 @@
     "source": "Decrypt",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-24T22:31:11.356585+00:00"
+    "fetched_at": "2026-12-25T02:50:07.867246+00:00"
+  },
+  {
+    "title": "Asia\u2019s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
+    "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761",
+    "summary": "Singapore and Hong Kong led Asia's efforts to tokenize real-world assets and build out supporting infrastructure.",
+    "source": "The Block",
+    "category": "Crypto",
+    "tier": 9,
+    "fetched_at": "2026-12-25T02:50:07.937808+00:00"
   },
   {
     "title": "The year in data: 5 charts that show how crypto changed in 2026",
@@ -96,15 +105,6 @@
     "source": "The Block",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-24T22:31:11.409381+00:00"
-  },
-  {
-    "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
-    "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
-    "summary": "Newer altcoin ETFs are showing strong investor demand despite their shorter trading histories.",
-    "source": "The Block",
-    "category": "Crypto",
-    "tier": 9,
-    "fetched_at": "2026-12-24T22:31:11.409422+00:00"
+    "fetched_at": "2026-12-25T02:50:07.937859+00:00"
   }
 ]
