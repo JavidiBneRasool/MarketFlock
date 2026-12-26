@@ -1,24 +1,36 @@
 [
   {
+    "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
+    "url": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
+    "summary": "",
+    "source": "CoinDesk",
+    "category": "Crypto",
+    "tier": 10,
+    "fetched_at": "2026-12-26T14:31:17.036061+00:00",
+    "credibility": "REVIEW",
+    "score": 6,
+    "verdict": "WARNING"
+  },
+  {
     "title": "Japan\u2019s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
     "url": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
     "summary": "",
     "source": "CoinDesk",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-12-26T07:55:14.273170+00:00",
+    "fetched_at": "2026-12-26T14:31:17.036138+00:00",
     "credibility": "REVIEW",
     "score": 6,
     "verdict": "WARNING"
   },
   {
-    "title": "Inside Venice, bitcoin pioneer Erik Voorhees\u2019 $1 billion private AI company",
-    "url": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
-    "summary": "",
-    "source": "CoinDesk",
+    "title": "EU\u2019s MiCA crypto register shows cracks 2 years after rollout",
+    "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout",
+    "summary": "ESMA\u2019s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027.",
+    "source": "CoinTelegraph",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-12-26T07:55:14.273226+00:00",
+    "fetched_at": "2026-12-26T14:31:17.111965+00:00",
     "credibility": "REVIEW",
     "score": 6,
     "verdict": "WARNING"
@@ -30,31 +42,19 @@
     "source": "CoinTelegraph",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-12-26T07:55:14.338246+00:00",
+    "fetched_at": "2026-12-26T14:31:17.112058+00:00",
     "credibility": "REVIEW",
     "score": 6,
     "verdict": "WARNING"
   },
   {
-    "title": "Bitcoin went mainstream, but can it stay revolutionary?",
-    "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary",
-    "summary": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
-    "source": "CoinTelegraph",
-    "category": "Crypto",
-    "tier": 10,
-    "fetched_at": "2026-12-26T07:55:14.338292+00:00",
-    "credibility": "REVIEW",
-    "score": 6,
-    "verdict": "WARNING"
-  },
-  {
-    "title": "Kyiv Missile Attack Injures 11 After Christmas Truce Ends",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce",
-    "summary": "A Russian ballistic missile attack on Kyiv injured at least 11 people hours after a two-day Christmas ceasefire brokered by US President Donald Trump ended, according to the Kyiv City Military Administration.",
+    "title": "EU\u2019s Gas-Buffer Depletion Slows With Stocks Back at 2021 Levels",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-26/eu-s-gas-buffer-depletion-slows-with-stocks-back-at-2021-levels",
+    "summary": "Depletion of Europe\u2019s natural gas buffers slowed this month, with inventories \u2014 which started winter at a historic low \u2014 inching back to 2021 levels.",
     "source": "Bloomberg Markets",
     "category": "Markets",
     "tier": 10,
-    "fetched_at": "2026-12-26T07:55:14.704219+00:00",
+    "fetched_at": "2026-12-26T14:31:17.748675+00:00",
     "credibility": "REVIEW",
     "score": 6,
     "verdict": "WARNING"
@@ -66,7 +66,7 @@
     "source": "Bloomberg Markets",
     "category": "Markets",
     "tier": 10,
-    "fetched_at": "2026-12-26T07:55:14.704262+00:00",
+    "fetched_at": "2026-12-26T14:31:17.748734+00:00",
     "credibility": "REVIEW",
     "score": 6,
     "verdict": "WARNING"
@@ -78,7 +78,7 @@
     "source": "Bitcoin Magazine",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-26T07:55:14.484276+00:00",
+    "fetched_at": "2026-12-26T14:31:17.243691+00:00",
     "credibility": "REVIEW",
     "score": 6,
     "verdict": "WARNING"
@@ -90,7 +90,7 @@
     "source": "Bitcoin Magazine",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-26T07:55:14.484321+00:00",
+    "fetched_at": "2026-12-26T14:31:17.243750+00:00",
     "credibility": "REVIEW",
     "score": 6,
     "verdict": "WARNING"
@@ -102,7 +102,7 @@
     "source": "Decrypt",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-26T07:55:14.535292+00:00",
+    "fetched_at": "2026-12-26T14:31:17.331789+00:00",
     "credibility": "REVIEW",
     "score": 6,
     "verdict": "WARNING"
@@ -114,7 +114,7 @@
     "source": "Decrypt",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-26T07:55:14.535332+00:00",
+    "fetched_at": "2026-12-26T14:31:17.331842+00:00",
     "credibility": "REVIEW",
     "score": 6,
     "verdict": "WARNING"
@@ -126,7 +126,7 @@
     "source": "The Block",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-26T07:55:14.575900+00:00",
+    "fetched_at": "2026-12-26T14:31:17.421051+00:00",
     "credibility": "REVIEW",
     "score": 6,
     "verdict": "WARNING"
@@ -138,7 +138,7 @@
     "source": "The Block",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-26T07:55:14.575960+00:00",
+    "fetched_at": "2026-12-26T14:31:17.421117+00:00",
     "credibility": "REVIEW",
     "score": 6,
     "verdict": "WARNING"
