@@ -6,7 +6,7 @@
     "source": "CoinDesk",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-12-26T23:12:26.543736+00:00"
+    "fetched_at": "2026-12-27T03:08:20.107639+00:00"
   },
   {
     "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
@@ -15,7 +15,7 @@
     "source": "CoinDesk",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-12-26T23:12:26.543793+00:00"
+    "fetched_at": "2026-12-27T03:08:20.107709+00:00"
   },
   {
     "title": "US crypto regulation: The year in review and what\u2019s at stake in 2027",
@@ -24,7 +24,7 @@
     "source": "CoinTelegraph",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-12-26T23:12:26.658674+00:00"
+    "fetched_at": "2026-12-27T03:08:20.218131+00:00"
   },
   {
     "title": "EU\u2019s MiCA crypto register shows cracks 2 years after rollout",
@@ -33,7 +33,16 @@
     "source": "CoinTelegraph",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-12-26T23:12:26.658726+00:00"
+    "fetched_at": "2026-12-27T03:08:20.218195+00:00"
+  },
+  {
+    "title": "Colombia\u2019s De la Espriella Targets 40% Government Spending Cut",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-26/colombia-s-de-la-espriella-targets-40-government-spending-cut",
+    "summary": "Colombian President Abelardo de la Espriella notified ministers of his intention to start cutting bureaucratic costs by 40%, following the approval of his economic rescue package earlier this month.",
+    "source": "Bloomberg Markets",
+    "category": "Markets",
+    "tier": 10,
+    "fetched_at": "2026-12-27T03:08:20.916872+00:00"
   },
   {
     "title": "More Than Dozen Air Force Tankers Land in Florida: Miami Herald",
@@ -42,16 +51,7 @@
     "source": "Bloomberg Markets",
     "category": "Markets",
     "tier": 10,
-    "fetched_at": "2026-12-26T23:12:27.553579+00:00"
-  },
-  {
-    "title": "MLB Labor Dispute Threatens 2027 Baseball Season",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-26/mlb-labor-dispute-threatens-2027-baseball-season-video",
-    "summary": "Bloomberg Sports Reporters Randall Williams and Vanessa Perdomo join Bloomberg This Weekend to discuss how Major League Baseball\u2019s lockout and dispute over a proposed salary cap could jeopardize the 2027 season while creating opportunities for women\u2019s sports to attract new fans. Speaking with hosts ",
-    "source": "Bloomberg Markets",
-    "category": "Markets",
-    "tier": 10,
-    "fetched_at": "2026-12-26T23:12:27.553623+00:00"
+    "fetched_at": "2026-12-27T03:08:20.916946+00:00"
   },
   {
     "title": "Bitcoin: The Fed Stole Christmas",
@@ -60,7 +60,7 @@
     "source": "Bitcoin Magazine",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-26T23:12:26.873424+00:00"
+    "fetched_at": "2026-12-27T03:08:20.435753+00:00"
   },
   {
     "title": "How to Talk Bitcoin to Your Relatives Over the Holidays",
@@ -69,7 +69,7 @@
     "source": "Bitcoin Magazine",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-26T23:12:26.873472+00:00"
+    "fetched_at": "2026-12-27T03:08:20.435810+00:00"
   },
   {
     "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
@@ -78,7 +78,7 @@
     "source": "Decrypt",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-26T23:12:26.984043+00:00"
+    "fetched_at": "2026-12-27T03:08:20.504626+00:00"
   },
   {
     "title": "Every AI Tool You Need in 2027",
@@ -87,7 +87,7 @@
     "source": "Decrypt",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-26T23:12:26.984082+00:00"
+    "fetched_at": "2026-12-27T03:08:20.504673+00:00"
   },
   {
     "title": "UAE \u2018spy sheikh\u2019 gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
@@ -96,7 +96,7 @@
     "source": "The Block",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-26T23:12:27.088802+00:00"
+    "fetched_at": "2026-12-27T03:08:20.576872+00:00"
   },
   {
     "title": "North Korean hackers breached two Binance executives\u2019 computers before separate group stole $6.3 billion: WSJ",
@@ -105,6 +105,6 @@
     "source": "The Block",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-26T23:12:27.088866+00:00"
+    "fetched_at": "2026-12-27T03:08:20.576939+00:00"
   }
 ]
