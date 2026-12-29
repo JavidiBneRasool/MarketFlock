@@ -1,93 +1,102 @@
 [
   {
-    "title": "Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins",
-    "url": "https://www.coindesk.com/tech/2026/12/29/crypto-mining-campaign-that-fooled-chatgpt-now-targets-claude-code-and-cursor-logins",
+    "title": "Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers",
+    "url": "https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers",
     "summary": "",
     "source": "CoinDesk",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-12-29T10:10:47.338401+00:00"
+    "fetched_at": "2026-12-29T18:22:40.565342+00:00"
   },
   {
-    "title": "U.S. 10-year yield could log its first year-end above 5% since 2001",
-    "url": "https://www.coindesk.com/markets/2026/12/29/u-s-10-year-yield-is-on-track-to-end-the-year-above-5-for-the-first-time-since-2001",
+    "title": "Kazakhstan starts adding locally mined bitcoin to state crypto reserve",
+    "url": "https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve",
     "summary": "",
     "source": "CoinDesk",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-12-29T10:10:47.338455+00:00"
+    "fetched_at": "2026-12-29T18:22:40.565391+00:00"
   },
   {
-    "title": "Lido plans January governance vote for post-quantum staking transition",
-    "url": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition",
-    "summary": "Lido\u2019s proposed migration would require node operators to register quantum-resistant keys or risk losing about 73 days of staking rewards.",
+    "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+    "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack",
+    "summary": "The incident comes less than three weeks after the Brazilian exchange published its first proof-of-reserves report following a court order.",
     "source": "CoinTelegraph",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-12-29T10:10:47.465348+00:00"
+    "fetched_at": "2026-12-29T18:22:40.678080+00:00"
   },
   {
-    "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
-    "url": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day",
-    "summary": "CoinShares\u2019 James Butterfill said the year\u2019s withdrawals amount to just 13% of the net inflows US spot Bitcoin ETFs attracted in their first two years.",
+    "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
+    "url": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb",
+    "summary": "Bitcoin could fall toward $45,000 as geopolitical uncertainty and monetary policy concerns drive long-term government bond yields higher.",
     "source": "CoinTelegraph",
     "category": "Crypto",
     "tier": 10,
-    "fetched_at": "2026-12-29T10:10:47.465399+00:00"
+    "fetched_at": "2026-12-29T18:22:40.678130+00:00"
   },
   {
-    "title": "Treasuries Fall, Stocks Waver as Crude Oil Rises: Markets Wrap",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates",
-    "summary": "US equity futures slipped and Treasuries fell as investors assessed the impact of US chip-export restrictions and geopolitical risks following the airstrike on Cuba. Crude oil rose.",
+    "title": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/court-halts-single-stock-perp-trading-on-kalshi-coinbase",
+    "summary": "A New York federal judge temporarily blocked trading of single-stock \u201cperpetual\u201d futures on Kalshi Inc., Coinbase Global Inc. and Kraken-owned Bitnomial.",
     "source": "Bloomberg Markets",
     "category": "Markets",
     "tier": 10,
-    "fetched_at": "2026-12-29T10:10:48.510792+00:00"
+    "fetched_at": "2026-12-29T18:22:41.436378+00:00"
   },
   {
-    "title": "Alwaleed Firm Sells $2 Billion of Stocks Including Citi, Meta",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-29/saudi-prince-alwaleed-s-firm-sells-2-billion-of-global-stocks",
-    "summary": "Saudi Prince Alwaleed bin Talal\u2019s Kingdom Holding Co. raised $2 billion by paring its stakes in global firms, reshaping its portfolio as the Gulf nation pushes for more domestic investment.",
+    "title": "Treasury Options See Heavy Buying of Bullish Wagers for January",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/treasury-options-see-heavy-buying-of-bullish-wagers-for-january",
+    "summary": "The Treasury market this week has seen strong demand for bets on a rally in 10-year note futures using options that expire next month, including one on Tuesday for about $9.4 million.",
     "source": "Bloomberg Markets",
     "category": "Markets",
     "tier": 10,
-    "fetched_at": "2026-12-29T10:10:48.510837+00:00"
+    "fetched_at": "2026-12-29T18:22:41.436422+00:00"
   },
   {
-    "title": "Bitcoin Mining Difficulty Falls 5.94% to 126.67 Trillion, Locking In Its First Annual Decline on Record",
-    "url": "https://bitcoinmagazine.com/news/bitcoin-mining-difficulty-falls-5-94-to",
-    "summary": "Bitcoin Magazine\n\nBitcoin Mining Difficulty Falls 5.94% to 126.67 Trillion, Locking In Its First Annual Decline on Record\nBitcoin\u2019s mining difficulty fell 5.94% to 126.67 trillion on Sunday, leaving it 14.6% below its 2025 close with one adjustment left before the year ends in January.\nThis post Bit",
+    "title": "How Bitcoin-Backed Loans and SBA Loans Offer Small Businesses Different Trade-Offs on Speed, Terms and Risk",
+    "url": "https://bitcoinmagazine.com/business/how-bitcoin-backed-loans-and-sba-loans",
+    "summary": "Bitcoin Magazine\n\nHow Bitcoin-Backed Loans and SBA Loans Offer Small Businesses Different Trade-Offs on Speed, Terms and Risk\nSALT Lending compares bitcoin-backed loans with SBA loans on funding speed, credit checks, rates, terms and risk, noting that each option carries trade-offs.\nThis post How Bi",
     "source": "Bitcoin Magazine",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-29T10:10:47.746777+00:00"
+    "fetched_at": "2026-12-29T18:22:40.896071+00:00"
   },
   {
-    "title": "Todd Ault: The Quantum Scare Is a \u201cHit Job\u201d on Bitcoin",
-    "url": "https://bitcoinmagazine.com/videos/todd-ault-the-quantum-scare-is-a-hit-job-on-bitcoin",
-    "summary": "&#9654;Bitcoin Magazine\n\nTodd Ault: The Quantum Scare Is a \u201cHit Job\u201d on Bitcoin\nHyperscale Data founder and co-executive chairman Todd Ault says the quantum scare is an effort to discredit Bitcoin, an innovation the government can't control.\nThis post Todd Ault: The Quantum Scare Is a \u201cHit Job\u201d on B",
+    "title": "Vietnam Grants SCEX Its First Crypto Exchange License as Domestic Investors Face Six-Month Deadline",
+    "url": "https://bitcoinmagazine.com/news/vietnam-grants-scex-its-first-crypto-exchange-license-as-domestic-investors-face-six-month-deadline",
+    "summary": "Bitcoin Magazine\n\nVietnam Grants SCEX Its First Crypto Exchange License as Domestic Investors Face Six-Month Deadline\nVietnam licensed SCEX, which holds $384.8 million in charter capital, and the exchange set Jan. 5, 2027, as the start of services for investors.\nThis post Vietnam Grants SCEX Its Fir",
     "source": "Bitcoin Magazine",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-29T10:10:47.746831+00:00"
+    "fetched_at": "2026-12-29T18:22:40.896135+00:00"
   },
   {
-    "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
-    "url": "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption",
-    "summary": "Google says Gemini will still help developers secure their software and students study cryptography. It offered no test results showing how well its new models can tell those requests apart.",
+    "title": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
+    "url": "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too",
+    "summary": "Anthropic detailed what Claude Desktop collected from users\u2019 computers, down to whether they ran antivirus software. It hasn\u2019t said how many phones it checked or what data they sent back.",
     "source": "Decrypt",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-29T10:10:47.835893+00:00"
+    "fetched_at": "2026-12-29T18:22:40.992967+00:00"
   },
   {
-    "title": "China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules",
-    "url": "https://decrypt.co/385708/china-ai-law-safety-liability-rules",
-    "summary": "China\u2019s 81-article bill would set safety rules from development through deployment, leaving open how far developers\u2019 responsibilities extend once someone overseas downloads and modifies a model like DeepSeek\u2019s V4 Pro.",
+    "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
+    "url": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
+    "summary": "Having hit its self-imposed 5% cap on Ethereum's supply, the Tom Lee-led treasury company ended a 76-week buying streak\u2014pivoting to share buybacks and staking yield.",
     "source": "Decrypt",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-29T10:10:47.835935+00:00"
+    "fetched_at": "2026-12-29T18:22:40.993012+00:00"
+  },
+  {
+    "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
+    "summary": "Initia is shutting down its blockchain after three exploits cost the network roughly $6.8 million.",
+    "source": "The Block",
+    "category": "Crypto",
+    "tier": 9,
+    "fetched_at": "2026-12-29T18:22:41.074958+00:00"
   },
   {
     "title": "Artemis shuts down crypto business following acquisition by Token Terminal",
@@ -96,15 +105,6 @@
     "source": "The Block",
     "category": "Crypto",
     "tier": 9,
-    "fetched_at": "2026-12-29T10:10:47.918889+00:00"
-  },
-  {
-    "title": "South Korea to ease restrictions to promote blockchain adoption among financial institutions",
-    "url": "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955",
-    "summary": "South Korea's Fair Trade Commission also announced plans to allow liquidity providers to reduce concentration in large crypto exchanges.",
-    "source": "The Block",
-    "category": "Crypto",
-    "tier": 9,
-    "fetched_at": "2026-12-29T10:10:47.918934+00:00"
+    "fetched_at": "2026-12-29T18:22:41.075003+00:00"
   }
 ]
